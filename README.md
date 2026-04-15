@@ -1,10 +1,22 @@
-# claude-code-production-starter
+<div align="center">
+  <img src="banner.png" alt=".claude/ starter kit" width="100%" />
+</div>
 
-> A battle-tested `.claude/` directory template for shipping real products with Claude Code.
+<br/>
 
-Most Claude Code setups are one `CLAUDE.md` file and vibes. This is what running Claude Code at production level actually looks like — quality gates with real thresholds, a multi-agent pipeline, git discipline that prevents accidents, security rules that catch secrets before they ship, and commands you can run on every project without thinking.
+<div align="center">
+  <strong>The .claude/ setup that ships real products.</strong>
+  <br/>
+  <sub>A complete, battle-tested Claude Code configuration — rules, agents, and commands ready to drop into any project.</sub>
+</div>
 
-Fork it, strip what you don't need, add your stack. Five minutes of setup instead of months of trial and error.
+<br/>
+
+---
+
+Most Claude Code setups are one `CLAUDE.md` file and vibes. This is what running Claude Code at production level actually looks like — quality gates with real thresholds, a five-agent pipeline, git discipline that prevents accidents, security rules that catch secrets before they ship, and `/build`, `/review`, `/debug` commands you can run on every project without thinking.
+
+Fork it. Strip what you don't need. Add your stack. Five minutes of setup, months of better output.
 
 ---
 
